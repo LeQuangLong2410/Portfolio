@@ -90,18 +90,18 @@ src/
 5. **Timeline** — Edit `TIMELINE` in `ExperienceSection.tsx`
 
 ## 🌐 Deployment
+🚀 Deploy with Vercel
 
-### Vercel (Recommended)
-```bash
-npx vercel
-```
+The easiest and most optimized way to deploy this project built with Next.js.
 
-### Netlify
-```bash
-npm run build
-# Deploy .next folder
-```
+Steps:
+1. Push your code to GitHub
+2. Go to https://vercel.com
+3. Sign in with your GitHub account
+4. Import this repository
+5. Click Deploy
+✅ Your site will be live in seconds with automatic CI/CD.
 
-## 📄 License
+🌍 Live Demo
 
-MIT — feel free to use as a template.
+My Portfolio: https://lequanglong-portfolio.vercel.app/ 
